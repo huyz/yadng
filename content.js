@@ -5,6 +5,7 @@ var _url_regex_2 = /^javascript:/;
 
 var _dragstart = function(e) {
 	_yadng.isSearch = false;
+	_yadng.selection = null; // Clear previous selection
 	_yadng.startX = e.x;
 	_yadng.startY = e.y;
 	var el = e.srcElement;
