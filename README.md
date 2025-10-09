@@ -11,6 +11,12 @@ For development or manual installation, see [INSTALL.md](INSTALL.md) for detaile
 
 ## Changelog ##
 
+**v0.3.4**
+
+1. Fix: Clear selection on dragstart to prevent reusing previous link when dragging non-link elements
+
+---
+
 **v0.3.3**
 
 1. Upgrade to Manifest V3 for better Chrome compatibility
