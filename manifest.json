@@ -1,8 +1,8 @@
 {
 	"manifest_version" : 3,
-	"name" : "Yet Another Drag and Go FIX",
+	"name" : "Yet Another Drag and Go (MV3)",
 	"short_name" : "yadng",
-	"version" : "0.3.4",
+	"version" : "0.3.4.9001",
 	"default_locale" : "en",
 	"description" : "__MSG_desc__",
 	"icons" : {
